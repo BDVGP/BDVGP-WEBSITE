@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BDV Global Partners</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="BDV Global Partners: architect-led development management for sustainable data centres and modular infrastructure. London · Seoul.">
+<meta name="description" content="BDV Global Partners: architect-led development management for sustainable data centres, modular dormitories, hotels and infrastructure, where programme is critical. London · Seoul.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#08201C">
 <!-- Font: Pretendard, one family for English + Korean. Font sizes are set in the <style> block below (h1, h2, h3, body, .label ...). -->
@@ -150,6 +150,24 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:.75em;width:9px;heig
 .compare th{font-family:var(--f-mono);font-weight:400;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .tablewrap{overflow-x:auto}
 
+
+/* sectors: building types where programme is critical */
+.sectors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:960px){.sectors{grid-template-columns:minmax(0,1fr)}}
+.sector{display:flex;flex-direction:column;gap:16px;padding:30px 28px 32px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.sector .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.sector svg{width:56px;height:56px;flex:none;stroke:var(--copper);fill:none;stroke-width:1.4}
+.sector h3{margin:0;font-size:1.35rem;font-weight:500;line-height:1.3}
+.sector .key{font-size:.84rem;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sector .key b{display:block;font-family:var(--f-mono);font-weight:400;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--copper);margin-bottom:3px}
+.sector ul.ticks{font-size:.9rem}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px;border-top:2px solid var(--ink);padding-top:24px}
+@media (max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.why{grid-template-columns:minmax(0,1fr)}}
+.why h4{margin:0 0 6px;font-size:1rem;font-weight:600}
+.why p{margin:0;font-size:.9rem}
+.whynote{margin-top:28px;font-size:.88rem;max-width:860px}
+
 /* data centres */
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
 @media (max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
@@ -200,11 +218,12 @@ footer .logo{color:var(--on-deep)}
     <a class="logo" href="#home"><b>BDV</b><span>Global Partners</span></a>
     <nav class="main" id="nav">
       <a href="#approach"><span class="en">What We Do</span><span class="ko">서비스</span></a>
+      <a href="#sectors"><span class="en">Sectors</span><span class="ko">적용 분야</span></a>
       <a href="#data-centres"><span class="en">Data Centres</span><span class="ko">데이터센터</span></a>
       <a href="#modular"><span class="en">Modular</span><span class="ko">모듈러</span></a>
       <a href="#sustainability"><span class="en">Sustainability</span><span class="ko">지속가능성</span></a>
       <a href="#projects"><span class="en">Projects</span><span class="ko">프로젝트</span></a>
-      <a href="#about"><span class="en">About</span><span class="ko">회사소개</span></a>
+      <a href="#about"><span class="en">About</span><span class="ko">회사 개요</span></a>
       <a class="platform" href="https://bdv-global.bubbleapps.io/" target="_blank" rel="noopener">BDV Platform ↗</a>
     </nav>
     <div class="tools">
@@ -241,11 +260,11 @@ footer .logo{color:var(--on-deep)}
   <div class="wrap inner">
     <div style="display:flex;flex-direction:column;gap:22px">
       <span class="label">Architect-led · London / Seoul</span>
-      <h1><span class="en">Designing the future of <b>sustainable digital infrastructure.</b></span><span class="ko">지속가능한 <b>디지털 인프라</b>의 미래를 설계합니다.</span></h1>
+      <h1><span class="en">Designing the future of <b>sustainable digital infrastructure.</b></span><span class="ko">지속가능한 <b>디지털 인프라와 건축의 미래</b></span></h1>
     </div>
     <div>
-      <p><span class="en">We bring landowners, investors, architects, engineers and manufacturers together to deliver data centres and modular buildings, from site feasibility to commissioning.</span><span class="ko">토지주, 투자자, 건축가, 엔지니어, 제조사를 하나의 팀으로 묶어 부지 타당성 검토부터 시운전까지 데이터센터와 모듈러 건축을 이끕니다.</span></p>
-      <div class="ctas"><a class="cta fill" href="#contact"><span class="en">Discuss a site</span><span class="ko">부지 상담하기</span></a><a class="cta" href="#approach"><span class="en">Our approach</span><span class="ko">일하는 방식</span></a></div>
+      <p><span class="en">We bring landowners, investors, architects, engineers and manufacturers together to deliver data centres and modular buildings, from site feasibility to commissioning.</span><span class="ko">데이터센터 및 모듈러 건축 분야에서 사업 발굴, 타당성 검토, 설계관리, 조달 및 시운전 검토까지 통합 개발관리 서비스를 제공합니다.</span></p>
+      <div class="ctas"><a class="cta fill" href="#contact"><span class="en">Discuss a site</span><span class="ko">사업 상담 문의</span></a><a class="cta" href="#approach"><span class="en">Our approach</span><span class="ko">일하는 방식</span></a></div>
     </div>
     <div class="meta"><span><span class="en">Development management</span><span class="ko">개발관리</span></span><span><span class="en">Data centres 10–40 MW</span><span class="ko">데이터센터 10~40MW</span></span><span><span class="en">Stacked &amp; infill modular</span><span class="ko">적층·인필 모듈러</span></span><span><span class="en">Scroll</span><span class="ko">스크롤</span> ↓</span></div>
   </div>
@@ -255,20 +274,59 @@ footer .logo{color:var(--on-deep)}
 <section class="band" style="padding-block:clamp(56px,8vw,96px)">
   <div class="wrap">
     <div class="pillars">
-      <div><span class="label">01</span><h3><span class="en">Development Management</span><span class="ko">개발관리</span></h3><p class="muted"><span class="en">One accountable lead on the client's side, from land to live load.</span><span class="ko">부지에서 가동까지, 발주자 편에 선 한 명의 책임자.</span></p></div>
-      <div><span class="label">02</span><h3><span class="en">Data Centres</span><span class="ko">데이터센터</span></h3><p class="muted"><span class="en">Power, land and planning resolved before design money is spent.</span><span class="ko">설계비를 쓰기 전에 전력·부지·인허가를 해결합니다.</span></p></div>
-      <div><span class="label">03</span><h3><span class="en">Modular Construction</span><span class="ko">모듈러 건축</span></h3><p class="muted"><span class="en">Stacked and infill systems, with manufacturers in the room from concept.</span><span class="ko">적층·인필 방식, 콘셉트 단계부터 제조사 참여.</span></p></div>
-      <div><span class="label">04</span><h3><span class="en">Sustainability</span><span class="ko">지속가능성</span></h3><p class="muted"><span class="en">Carbon, energy, water and community written into the brief.</span><span class="ko">탄소·에너지·물·지역사회를 처음부터 설계 조건에.</span></p></div>
+      <div><span class="label">01</span><h3><span class="en">Development Management</span><span class="ko">개발관리</span></h3><p class="muted"><span class="en">One accountable lead on the client's side, from land to live load.</span><span class="ko">부지 확보부터 운영 개시까지 발주자 관점의 통합 사업관리 서비스를 제공합니다.</span></p></div>
+      <div><span class="label">02</span><h3><span class="en">Data Centres</span><span class="ko">데이터센터</span></h3><p class="muted"><span class="en">Power, land and planning resolved before design money is spent.</span><span class="ko">사업 초기 전력·부지·인허가 타당성을 검토합니다.</span></p></div>
+      <div><span class="label">03</span><h3><span class="en">Modular Construction</span><span class="ko">모듈러 건축</span></h3><p class="muted"><span class="en">Stacked and infill systems, with manufacturers in the room from concept.</span><span class="ko">적층·인필 공법 검토 및 초기 설계 단계의 제조사 협업을 지원합니다.</span></p></div>
+      <div><span class="label">04</span><h3><span class="en">Sustainability</span><span class="ko">지속가능성</span></h3><p class="muted"><span class="en">Carbon, energy, water and community written into the brief.</span><span class="ko">탄소, 에너지, 물, 지역사회 영향을 처음부터 설계 조건에 반영합니다.</span></p></div>
     </div>
   </div>
 </section>
 
+<!-- SECTORS -->
+<section class="band" id="sectors" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="wrap">
+    <div class="head">
+      <div class="stack"><span class="label"><span class="en">Sectors</span><span class="ko">적용 분야</span></span><h2><span class="en">Buildings where time is revenue. <b>Open sooner, earn sooner.</b></span><span class="ko">조기 준공과 운영 개시가 <b>사업성을 좌우하는 시설</b></span></h2></div>
+      <p class="muted"><span class="en">Modular delivery pays most where a fixed opening date drives the business case. Modules are built in the factory while foundations, power and permits progress on site, so the two programmes run in parallel instead of one after the other.</span><span class="ko">개장 일정이 사업성에 직결되는 시설일수록 모듈러 공법의 효과가 큽니다. 현장 기초공사 및 전력·인허가 절차와 공장 모듈 제작을 동시에 진행하여 전체 공기를 단축합니다.</span></p>
+    </div>
+    <div class="sectors">
+      <article class="sector">
+        <div class="top"><span class="label">01</span><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="14" width="44" height="34"/><path d="M6 24H50M17 14V48M28 14V48M39 14V48"/><path d="M11 30V42M22 30V42M33 30V42M44 30V42" stroke-dasharray="2 3"/><path d="M20 8H36M28 8V14"/></svg></div>
+        <h3><span class="en">Modular data centres</span><span class="ko">모듈러 데이터센터</span></h3>
+        <p class="muted" style="margin:0"><span class="en">Tenants sign against a ready-for-service date. Every month gained means lease income starts sooner and construction interest stops sooner. Power, cooling and white-space modules are built in the factory while the grid connection is completed, then capacity is added in phases as tenants arrive.</span><span class="ko">임차인은 데이터홀별 가동 준비(RFS) 일정을 기준으로 계약합니다. 가동 시점이 앞당겨질수록 임대수익이 조기에 발생하고 건설 기간 금융비용이 줄어듭니다. 계통 연계 공사와 병행하여 전력·냉각·데이터홀 모듈을 공장에서 제작하고, 임차 수요에 맞춰 단계별로 증설합니다.</span></p>
+        <div class="key"><b><span class="en">Critical date</span><span class="ko">핵심 일정</span></b><span class="en">Ready-for-service (RFS) date</span><span class="ko">데이터홀별 가동 준비(RFS)</span></div>
+        <ul class="ticks"><li><span class="en">Earlier lease income, shorter interest carry</span><span class="ko">임대수익 조기 발생 및 금융비용 절감</span></li><li><span class="en">Capacity phased with demand</span><span class="ko">수요에 연계한 단계별 증설</span></li><li><span class="en">Repeatable pods for the next phase</span><span class="ko">표준 모듈의 반복 적용</span></li></ul>
+      </article>
+      <article class="sector">
+        <div class="top"><span class="label">02</span><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="8" width="40" height="40"/><path d="M8 21H48M8 34H48M21 8V48M35 8V48"/><path d="M12 15H17M26 15H31M40 15H45M12 28H17M26 28H31M40 28H45M12 41H17M40 41H45"/><path d="M25 48V40H31V48"/></svg></div>
+        <h3><span class="en">Dormitories for workers and students</span><span class="ko">기숙사 (외국인 근로자·학생)</span></h3>
+        <p class="muted" style="margin:0"><span class="en">Demand arrives on a fixed date: a semester start, or a workforce intake tied to visas and production schedules. Miss it and beds stand empty for a term, or workers need costly interim housing. Repeated room layouts suit factory production, with the same quality in every unit.</span><span class="ko">입주 수요가 학기 개시일, 또는 비자·생산 일정에 따른 근로자 입국 시점에 집중됩니다. 준공이 지연되면 한 학기 이상의 공실이나 임시 숙소 비용이 발생합니다. 동일 평면이 반복되는 기숙사는 공장 제작에 적합하며, 전 호실의 품질을 균일하게 관리할 수 있습니다.</span></p>
+        <div class="key"><b><span class="en">Critical date</span><span class="ko">핵심 일정</span></b><span class="en">Semester start or workforce arrival</span><span class="ko">학기 개시일 · 근로자 입국 시점</span></div>
+        <ul class="ticks"><li><span class="en">Full occupancy from opening day</span><span class="ko">준공 직후 입주 가능</span></li><li><span class="en">Repeatable room modules</span><span class="ko">표준 호실 모듈의 반복 생산</span></li><li><span class="en">Expand by adding wings or floors</span><span class="ko">동·층 단위 단계 증축</span></li></ul>
+      </article>
+      <article class="sector">
+        <div class="top"><span class="label">03</span><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M10 48V12H46V48"/><path d="M6 48H50"/><path d="M16 18H22M25 18H31M34 18H40M16 26H22M25 26H31M34 26H40M16 34H22M25 34H31M34 34H40"/><path d="M23 48V40H33V48"/><path d="M18 6H38"/></svg></div>
+        <h3><span class="en">Hotels</span><span class="ko">호텔</span></h3>
+        <p class="muted" style="margin:0"><span class="en">A hotel earns nothing until the doors open, while pre-opening staff, marketing and loan interest are already running. Opening on time for the season protects the first year of revenue. Guest rooms and bathroom pods repeat floor after floor, so they can be finished in the factory while the lobby and podium are built on site.</span><span class="ko">호텔은 개관 전까지 매출이 발생하지 않는 반면, 개관 준비 인력·마케팅 비용과 금융 이자는 먼저 발생합니다. 성수기 이전 개관은 초기 연도 매출 확보에 직결됩니다. 반복되는 객실과 욕실 모듈은 공장에서 마감까지 완료하고, 로비 및 저층부 공사와 병행하여 설치합니다.</span></p>
+        <div class="key"><b><span class="en">Critical date</span><span class="ko">핵심 일정</span></b><span class="en">Opening before peak season</span><span class="ko">성수기 이전 개관</span></div>
+        <ul class="ticks"><li><span class="en">Shorter pre-opening cost period</span><span class="ko">개관 준비 비용 발생 기간 단축</span></li><li><span class="en">Factory-finished rooms and bathroom pods</span><span class="ko">공장 마감 객실·욕실 모듈</span></li><li><span class="en">Less noise and disruption on site</span><span class="ko">현장 소음 및 민원 최소화</span></li></ul>
+      </article>
+    </div>
+    <div class="why">
+      <div><h4><span class="en">Parallel programmes</span><span class="ko">공정 병행</span></h4><p class="muted"><span class="en">Factory production runs alongside site works and permits.</span><span class="ko">공장 제작과 현장 공사·인허가를 동시에 진행합니다.</span></p></div>
+      <div><h4><span class="en">Earlier revenue</span><span class="ko">조기 매출</span></h4><p class="muted"><span class="en">Rent, room and bed income starts sooner.</span><span class="ko">임대료·객실·기숙사 수입이 조기에 발생합니다.</span></p></div>
+      <div><h4><span class="en">Lower finance cost</span><span class="ko">금융비용 절감</span></h4><p class="muted"><span class="en">Fewer months of construction interest and pre-opening cost.</span><span class="ko">건설 이자 및 개관 준비 비용 발생 기간을 단축합니다.</span></p></div>
+      <div><h4><span class="en">Programme certainty</span><span class="ko">공정 안정성</span></h4><p class="muted"><span class="en">Less exposure to weather and site labour shortages.</span><span class="ko">기상 여건과 현장 인력 수급의 영향을 줄입니다.</span></p></div>
+    </div>
+    <p class="muted whynote"><span class="en">Time savings depend on fixing the design early. BDV brings manufacturers in at concept stage so the factory slot and the site programme line up.</span><span class="ko">공기 단축 효과는 설계의 조기 확정을 전제로 합니다. BDV는 초기 설계 단계부터 제조사와 협업하여 공장 제작 일정과 현장 공정을 연계합니다.</span></p>
+  </div>
+</section>
 <!-- APPROACH -->
 <section class="band deep" id="approach">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">Our approach</span><span class="ko">일하는 방식</span></span><h2><span class="en">Seven gates. <b>No spend without a pass.</b></span><span class="ko">일곱 개의 관문. <b>통과해야 다음 비용을 씁니다.</b></span></h2></div>
-      <p class="muted"><span class="en">BDV is an independent development manager. Every project passes defined technical and commercial tests before the next stage of spend is committed, so clients never pay for design on a site that cannot get power.</span><span class="ko">BDV는 독립 개발관리 회사입니다. 모든 프로젝트는 다음 단계 비용을 쓰기 전에 정해진 기술·사업 기준을 통과해야 합니다. 전력을 받을 수 없는 부지에 설계비를 쓰는 일이 없도록 합니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">Our approach</span><span class="ko">일하는 방식</span></span><h2><span class="en">Seven gates. <b>No spend without a pass.</b></span><span class="ko">단계별 의사결정 및 <b>개발관리 체계</b></span></h2></div>
+      <p class="muted"><span class="en">BDV is an independent development manager. Every project passes defined technical and commercial tests before the next stage of spend is committed, so clients never pay for design on a site that cannot get power.</span><span class="ko">각 개발 단계에서 기술적·사업적 타당성을 검토하고 승인 절차를 거쳐 후속 투자를 결정함으로써 초기 사업 리스크를 관리합니다. 전력 확보가 불가능한 부지에 설계비가 투입되지 않도록 합니다.</span></p>
     </div>
     <div class="steps">
       <ul class="steplist" role="tablist" id="steplist"></ul>
@@ -281,19 +339,19 @@ footer .logo{color:var(--on-deep)}
 <section class="band" id="data-centres">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">Data centres</span><span class="ko">데이터센터</span></span><h2><span class="en">Bankable sites are scarce. <b>Power is the first question.</b></span><span class="ko">투자 가능한 부지는 드뭅니다. <b>첫 질문은 전력입니다.</b></span></h2></div>
-      <p class="muted"><span class="en">We focus on 10–40 MW developments for private landowners, asset managers and infrastructure investors, turning a promising site into a permitted, power-secured, investable project.</span><span class="ko">민간 토지주, 자산운용사, 인프라 투자자를 위한 10~40MW 개발에 집중하며, 유망한 부지를 인허가와 전력이 확보된 투자 가능한 프로젝트로 만듭니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">Data centres</span><span class="ko">데이터센터</span></span><h2><span class="en">Bankable sites are scarce. <b>Power is the first question.</b></span><span class="ko">전력 확보를 중심으로 한 <b>데이터센터 개발 전략</b></span></h2></div>
+      <p class="muted"><span class="en">We focus on 10–40 MW developments for private landowners, asset managers and infrastructure investors, turning a promising site into a permitted, power-secured, investable project.</span><span class="ko">민간 토지주, 자산운용사, 인프라 투자자를 위한 10~40MW급 개발에 집중합니다. 유망 부지의 인허가 및 전력 확보 전략을 수립하여 투자 실행 가능성을 높입니다.</span></p>
     </div>
     <div class="split">
       <div class="item"><h3><span class="en">Site discovery &amp; screening</span><span class="ko">부지 발굴·검토</span></h3><p class="muted"><span class="en">Title, zoning, grid capacity, fibre, water, flood, access and neighbours.</span><span class="ko">권리관계, 용도지역, 계통용량, 광케이블, 용수, 침수, 접근성, 주변 민원.</span></p></div>
-      <div class="item"><h3><span class="en">Power strategy</span><span class="ko">전력 전략</span></h3><p class="muted"><span class="en">Utility applications, connection programme and phasing IT load against supply.</span><span class="ko">수전 신청, 연계 일정, 공급 용량에 맞춘 IT 부하 단계화.</span></p></div>
-      <div class="item"><h3><span class="en">Development management</span><span class="ko">개발관리</span></h3><p class="muted"><span class="en">Consultant procurement, design coordination, cost plans and investment-committee reporting.</span><span class="ko">컨설턴트 조달, 설계 조정, 비용계획, 투자심의 보고.</span></p></div>
-      <div class="item"><h3><span class="en">What we are not</span><span class="ko">BDV가 하지 않는 일</span></h3><p class="muted"><span class="en">Not a land broker or fund manager. Regulated roles are carried out by registered firms we appoint or work alongside.</span><span class="ko">부동산 중개나 집합투자업무는 하지 않습니다. 법정 업무는 등록된 전문 회사와 함께 수행합니다.</span></p></div>
+      <div class="item"><h3><span class="en">Power strategy</span><span class="ko">전력 전략</span></h3><p class="muted"><span class="en">Utility applications, connection programme and phasing IT load against supply.</span><span class="ko">수전 신청, 연계 일정, 공급 용량에 맞춘 단계별 IT 부하 계획.</span></p></div>
+      <div class="item"><h3><span class="en">Development management</span><span class="ko">개발관리</span></h3><p class="muted"><span class="en">Consultant procurement, design coordination, cost plans and investment-committee reporting.</span><span class="ko">전문 자문사 선정, 설계 조정, 비용계획, 투자심의 보고.</span></p></div>
+      <div class="item"><h3><span class="en">What we are not</span><span class="ko">업무 범위</span></h3><p class="muted"><span class="en">Not a land broker or fund manager. Regulated roles are carried out by registered firms we appoint or work alongside.</span><span class="ko">부동산 중개 및 펀드 운용 업무는 수행하지 않습니다. 법정 업무(설계 날인, 금융 중개, 법률 자문 등)는 등록된 전문 회사가 수행합니다.</span></p></div>
     </div>
     <div class="figs">
       <div class="fig"><span class="n">1.4%</span><span><span class="en">Vacancy in primary North American data centre markets, H1 2026, a record low.</span><span class="ko">2026년 상반기 북미 주요 데이터센터 시장 공실률, 역대 최저.</span></span><a href="https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026" target="_blank" rel="noopener">CBRE · H1 2026</a></div>
-      <div class="fig"><span class="n">+33.7%</span><span><span class="en">Growth in primary-market supply year on year, and demand still outpaces it.</span><span class="ko">주요 시장 공급이 전년 대비 33.7% 늘었지만 수요가 더 빠릅니다.</span></span><a href="https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026" target="_blank" rel="noopener">CBRE · H1 2026</a></div>
-      <div class="fig"><span class="n">75.5 → 15 h</span><span><span class="en">On-site installation per prefabricated white-space pod in one Schneider Electric / Compass study. A process gain, not a whole-project figure.</span><span class="ko">슈나이더·컴파스 연구의 프리팹 포드 1개당 현장 설치 시간. 전체 공기가 아닌 특정 공정의 개선입니다.</span></span><a href="https://itbrief.co.uk/story/schneider-electric-launches-modular-ai-data-centre-design" target="_blank" rel="noopener">IT Brief · Nov 2026</a></div>
+      <div class="fig"><span class="n">+33.7%</span><span><span class="en">Growth in primary-market supply year on year, and demand still outpaces it.</span><span class="ko">주요 시장 공급의 전년 대비 증가율. 수요 증가는 이를 상회합니다.</span></span><a href="https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026" target="_blank" rel="noopener">CBRE · H1 2026</a></div>
+      <div class="fig"><span class="n">75.5 → 15 h</span><span><span class="en">On-site installation per prefabricated white-space pod in one Schneider Electric / Compass study. A process gain, not a whole-project figure.</span><span class="ko">슈나이더 일렉트릭·컴파스 연구 기준 프리팹 포드 1개당 현장 설치 시간 (특정 공정 기준, 전체 공기 아님).</span></span><a href="https://itbrief.co.uk/story/schneider-electric-launches-modular-ai-data-centre-design" target="_blank" rel="noopener">IT Brief · Nov 2026</a></div>
     </div>
   </div>
 </section>
@@ -302,8 +360,8 @@ footer .logo{color:var(--on-deep)}
 <section class="band" id="modular" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">Modular infrastructure</span><span class="ko">모듈러 인프라</span></span><h2><span class="en">Two ways to build in modules. <b>Chosen per site.</b></span><span class="ko">모듈러로 짓는 두 가지 방식. <b>부지마다 선택합니다.</b></span></h2></div>
-      <p class="muted"><span class="en">Manufacturers join at concept stage under a paid design-assist agreement, so grids, module sizes, transport, lifting, fire strategy and service interfaces are solved once. We stay manufacturer-neutral.</span><span class="ko">제조사는 콘셉트 단계에 유상 설계지원 계약으로 참여해 그리드, 모듈 크기, 운송, 양중, 방재, 설비 접점을 한 번에 해결합니다. BDV는 특정 제조사에 묶이지 않습니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">Modular infrastructure</span><span class="ko">모듈러 인프라</span></span><h2><span class="en">Two ways to build in modules. <b>Chosen per site.</b></span><span class="ko">프로젝트 특성에 따른 <b>모듈러 공법 선정</b></span></h2></div>
+      <p class="muted"><span class="en">Manufacturers join at concept stage under a paid design-assist agreement, so grids, module sizes, transport, lifting, fire strategy and service interfaces are solved once. We stay manufacturer-neutral.</span><span class="ko">제조사는 콘셉트 단계부터 유상 설계지원 계약으로 참여하여 그리드, 모듈 규격, 운송·양중, 방재, 설비 인터페이스를 사전에 검토합니다. BDV는 특정 제조사·시공사에 의존하지 않는 독립적 판단을 원칙으로 합니다.</span></p>
     </div>
     <div class="systems">
       <article class="system">
@@ -325,16 +383,16 @@ footer .logo{color:var(--on-deep)}
           </svg>
         </figure>
         <ol class="dgsteps" data-for="dg-stack" aria-hidden="true">
-          <li data-t="0"><b>1</b><span class="en">Foundation</span><span class="ko">기초</span></li>
+          <li data-t="0"><b>1</b><span class="en">Foundation</span><span class="ko">기초공사</span></li>
           <li data-t="0.9"><b>2</b><span class="en">Lift &amp; stack modules</span><span class="ko">모듈 양중·적층</span></li>
-          <li data-t="4.5"><b>3</b><span class="en">Connect &amp; fit out</span><span class="ko">연결·설비</span></li>
-          <li data-t="5.4"><b>4</b><span class="en">Add modules to expand</span><span class="ko">모듈 추가로 증설</span></li>
+          <li data-t="4.5"><b>3</b><span class="en">Connect &amp; fit out</span><span class="ko">접합·설비 연결</span></li>
+          <li data-t="5.4"><b>4</b><span class="en">Add modules to expand</span><span class="ko">모듈 추가 증설</span></li>
         </ol>
         <div class="txt">
           <span class="label"><span class="en">System A</span><span class="ko">방식 A</span></span>
           <h3><span class="en">Stacked modules</span><span class="ko">적층 방식</span></h3>
-          <p class="muted"><span class="en">Self-supporting volumetric modules are finished in the factory, then stacked and connected on site. The fastest route for low-rise data halls, plant rooms and accommodation.</span><span class="ko">자체 구조를 갖춘 박스형 모듈을 공장에서 완성한 뒤 현장에서 쌓고 연결합니다. 저층 데이터홀, 기계실, 숙소에 가장 빠른 방식입니다.</span></p>
-          <ul class="ticks"><li><span class="en">Highest factory completion</span><span class="ko">공장 완성도가 가장 높음</span></li><li><span class="en">Repeatable data hall or pod units</span><span class="ko">반복 가능한 데이터홀·포드 단위</span></li><li><span class="en">Phase by adding modules</span><span class="ko">모듈을 더해 단계 증설</span></li></ul>
+          <p class="muted"><span class="en">Self-supporting volumetric modules are finished in the factory, then stacked and connected on site. The fastest route for low-rise data halls, plant rooms and accommodation.</span><span class="ko">자립형 구조 모듈을 공장에서 제작한 후 현장에서 적층·접합합니다. 저층 데이터홀, 기계실 및 숙소의 신속한 구축에 적합합니다.</span></p>
+          <ul class="ticks"><li><span class="en">Highest factory completion</span><span class="ko">공장 제작 비율 최대화</span></li><li><span class="en">Repeatable data hall or pod units</span><span class="ko">데이터홀·포드 단위 반복 적용</span></li><li><span class="en">Phase by adding modules</span><span class="ko">수평 방향 모듈 증설</span></li></ul>
         </div>
       </article>
       <article class="system">
@@ -356,14 +414,14 @@ footer .logo{color:var(--on-deep)}
         </figure>
         <ol class="dgsteps" data-for="dg-infill" aria-hidden="true">
           <li data-t="0"><b>1</b><span class="en">Steel frame</span><span class="ko">철골 프레임</span></li>
-          <li data-t="2.3"><b>2</b><span class="en">Slide modules into bays</span><span class="ko">모듈을 베이에 삽입</span></li>
-          <li data-t="5.8"><b>3</b><span class="en">Swap or add any bay</span><span class="ko">베이별 교체·추가</span></li>
+          <li data-t="2.3"><b>2</b><span class="en">Slide modules into bays</span><span class="ko">베이별 모듈 삽입</span></li>
+          <li data-t="5.8"><b>3</b><span class="en">Swap or add any bay</span><span class="ko">베이별 교체·증설</span></li>
         </ol>
         <div class="txt">
           <span class="label"><span class="en">System B</span><span class="ko">방식 B</span></span>
           <h3><span class="en">Frame and infill</span><span class="ko">인필 방식</span></h3>
-          <p class="muted"><span class="en">A steel primary frame carries the loads; factory-built modules slide into each bay. Suits taller buildings, heavier plant and future change, because modules can be swapped without touching the structure.</span><span class="ko">철골 주구조가 하중을 받고, 공장에서 만든 모듈을 각 베이에 끼워 넣습니다. 고층, 무거운 설비, 향후 변경에 유리하며 구조체를 건드리지 않고 모듈을 교체할 수 있습니다.</span></p>
-          <ul class="ticks"><li><span class="en">Greater height and span</span><span class="ko">더 높은 층수와 넓은 경간</span></li><li><span class="en">Heavy MEP on the frame, not the module</span><span class="ko">무거운 설비는 모듈이 아닌 프레임에</span></li><li><span class="en">Replace modules as IT density rises</span><span class="ko">IT 밀도 증가 시 모듈 교체</span></li></ul>
+          <p class="muted"><span class="en">A steel primary frame carries the loads; factory-built modules slide into each bay. Suits taller buildings, heavier plant and future change, because modules can be swapped without touching the structure.</span><span class="ko">독립 건축 구조체가 모듈 하중을 지지하며, 공장 제작 모듈을 구조체 내부에 삽입합니다. 고층 건물, 고하중 설비 및 향후 변경에 유리하며, 구조체 변경 없이 모듈을 교체할 수 있습니다.</span></p>
+          <ul class="ticks"><li><span class="en">Greater height and span</span><span class="ko">고층·장스팬 구성 가능</span></li><li><span class="en">Heavy MEP on the frame, not the module</span><span class="ko">고하중 설비는 구조 프레임이 지지</span></li><li><span class="en">Replace modules as IT density rises</span><span class="ko">IT 밀도 증가 시 모듈 단위 교체</span></li></ul>
         </div>
       </article>
     </div>
@@ -371,10 +429,10 @@ footer .logo{color:var(--on-deep)}
       <table class="compare">
         <thead><tr><th></th><th><span class="en">Stacked</span><span class="ko">적층</span></th><th><span class="en">Infill</span><span class="ko">인필</span></th></tr></thead>
         <tbody>
-          <tr><td><span class="en">Structure</span><span class="ko">구조</span></td><td><span class="en">Module carries load</span><span class="ko">모듈이 하중 부담</span></td><td><span class="en">Steel frame carries load</span><span class="ko">철골 프레임이 하중 부담</span></td></tr>
-          <tr><td><span class="en">Best for</span><span class="ko">적합 용도</span></td><td><span class="en">Low-rise halls, edge sites, plant</span><span class="ko">저층 데이터홀, 엣지, 기계실</span></td><td><span class="en">Multi-storey, urban, heavy plant</span><span class="ko">다층, 도심형, 대형 설비</span></td></tr>
-          <tr><td><span class="en">Flexibility</span><span class="ko">유연성</span></td><td><span class="en">Add modules sideways</span><span class="ko">옆으로 모듈 추가</span></td><td><span class="en">Swap modules within the frame</span><span class="ko">프레임 안에서 모듈 교체</span></td></tr>
-          <tr><td><span class="en">Site work</span><span class="ko">현장 작업</span></td><td><span class="en">Foundations, stacking, connections</span><span class="ko">기초, 적층, 접합</span></td><td><span class="en">Frame erection, then infill</span><span class="ko">프레임 세운 뒤 인필</span></td></tr>
+          <tr><td><span class="en">Structure</span><span class="ko">구조</span></td><td><span class="en">Module carries load</span><span class="ko">모듈 자체가 하중 부담</span></td><td><span class="en">Steel frame carries load</span><span class="ko">건축 구조체가 하중 부담</span></td></tr>
+          <tr><td><span class="en">Best for</span><span class="ko">적합 용도</span></td><td><span class="en">New build, low-rise halls, edge sites, plant, accommodation</span><span class="ko">신축, 저층 데이터홀, 엣지, 기계실, 숙소</span></td><td><span class="en">Multi-storey, urban, heavy plant</span><span class="ko">고층·도심형 개발, 대형 설비</span></td></tr>
+          <tr><td><span class="en">Flexibility</span><span class="ko">유연성</span></td><td><span class="en">Add modules sideways</span><span class="ko">수평 방향 모듈 증설</span></td><td><span class="en">Swap modules within the frame</span><span class="ko">구조 프레임 내 모듈 교체</span></td></tr>
+          <tr><td><span class="en">Site work</span><span class="ko">현장 작업</span></td><td><span class="en">Foundations, stacking, connections</span><span class="ko">기초공사, 적층, 접합</span></td><td><span class="en">Frame erection, then infill</span><span class="ko">철골 골조 시공 후 모듈 반입·설치</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -385,19 +443,19 @@ footer .logo{color:var(--on-deep)}
 <section class="band deep" id="sustainability">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">Sustainability</span><span class="ko">지속가능성</span></span><h2><span class="en">Sustainability that <b>lenders can underwrite.</b></span><span class="ko">금융기관이 <b>인정하는 지속가능성.</b></span></h2></div>
-      <p class="muted"><span class="en">Environmental performance is part of the investment case, measured in the units operators and lenders use: PUE, WUE and kgCO₂e.</span><span class="ko">환경 성능을 투자 논리의 일부로 다루며, 운영사와 금융기관이 쓰는 PUE, WUE, kgCO₂e로 측정합니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">Sustainability</span><span class="ko">지속가능성</span></span><h2><span class="en">Sustainability that <b>lenders can underwrite.</b></span><span class="ko">지속가능성을 고려한 <b>개발 전략</b></span></h2></div>
+      <p class="muted"><span class="en">Environmental performance is part of the investment case, measured in the units operators and lenders use: PUE, WUE and kgCO₂e.</span><span class="ko">환경 성능을 주요 투자 검토 요소로 반영하고, 운영사와 금융기관이 활용하는 PUE·WUE·kgCO₂e 등 정량적 지표로 관리합니다.</span></p>
     </div>
     <div class="pillars" style="border-color:rgba(255,255,255,.14)">
       <div><span class="label">Carbon</span><p><span class="en">Whole-life carbon; lower-carbon structure and module reuse.</span><span class="ko">전과정 탄소, 저탄소 구조, 모듈 재사용.</span></p></div>
       <div style="border-color:rgba(255,255,255,.14)"><span class="label">Energy</span><p><span class="en">PUE targets set at brief stage; renewable supply options.</span><span class="ko">기획 단계 PUE 목표, 재생에너지 조달.</span></p></div>
-      <div style="border-color:rgba(255,255,255,.14)"><span class="label">Water</span><p><span class="en">Cooling chosen against local water stress.</span><span class="ko">지역 물 여건에 맞춘 냉각 방식.</span></p></div>
+      <div style="border-color:rgba(255,255,255,.14)"><span class="label">Water</span><p><span class="en">Cooling chosen against local water stress.</span><span class="ko">지역 수자원 여건에 맞춘 냉각 방식.</span></p></div>
       <div style="border-color:rgba(255,255,255,.14)"><span class="label">Heat &amp; community</span><p><span class="en">Waste-heat offtake and early local engagement.</span><span class="ko">폐열 공급, 초기 지역사회 협의.</span></p></div>
     </div>
     <div class="figs">
-      <div class="fig" style="border-color:var(--on-deep)"><span class="n">PUE 1.15–1.3</span><span class="muted"><span class="en">Designed annual PUE, EcoDataCenter Falun expansion, Sweden: renewable power, surplus heat reused via CHP. Precedent, not a BDV project.</span><span class="ko">스웨덴 에코데이터센터 팔룬 증설의 설계 연간 PUE. 재생에너지, 열병합 폐열 재사용. 참고 사례(BDV 수행 아님).</span></span><a href="https://www.nib.int/loan/ecodc-ab-59238" target="_blank" rel="noopener" style="color:var(--on-deep-muted)">Nordic Investment Bank · 2024</a></div>
-      <div class="fig" style="border-color:var(--on-deep)"><span class="n">5.6 MW</span><span class="muted"><span class="en">Corgan's Project Mills, Nevada: LEED Platinum, data hall wings added as demand requires. Precedent, not a BDV project.</span><span class="ko">미국 네바다 코건 Project Mills. LEED 플래티넘, 수요에 따라 데이터홀 증설. 참고 사례(BDV 수행 아님).</span></span><a href="https://www.corgan.com/projects/confidential-technology-client-project-mills-data-center" target="_blank" rel="noopener" style="color:var(--on-deep-muted)">Corgan</a></div>
-      <div class="fig" style="border-color:var(--on-deep)"><span class="n">G1</span><span class="muted"><span class="en">Community, noise and heat are screened at the first gate, because local opposition is now a planning risk in its own right.</span><span class="ko">소음, 열, 지역사회 영향은 첫 관문에서 검토합니다. 주민 반대는 이제 그 자체로 인허가 리스크입니다.</span></span></div>
+      <div class="fig" style="border-color:var(--on-deep)"><span class="n">PUE 1.15–1.3</span><span class="muted"><span class="en">Designed annual PUE, EcoDataCenter Falun expansion, Sweden: renewable power, surplus heat reused via CHP. Precedent, not a BDV project.</span><span class="ko">스웨덴 에코데이터센터 팔룬 증설의 설계 연간 PUE. 재생에너지, 열병합 폐열 재사용. 참고 사례이며 BDV 수행 프로젝트가 아닙니다.</span></span><a href="https://www.nib.int/loan/ecodc-ab-59238" target="_blank" rel="noopener" style="color:var(--on-deep-muted)">Nordic Investment Bank · 2024</a></div>
+      <div class="fig" style="border-color:var(--on-deep)"><span class="n">5.6 MW</span><span class="muted"><span class="en">Corgan's Project Mills, Nevada: LEED Platinum, data hall wings added as demand requires. Precedent, not a BDV project.</span><span class="ko">미국 네바다 코건 Project Mills. LEED 플래티넘, 수요에 따라 데이터홀 증설. 참고 사례이며 BDV 수행 프로젝트가 아닙니다.</span></span><a href="https://www.corgan.com/projects/confidential-technology-client-project-mills-data-center" target="_blank" rel="noopener" style="color:var(--on-deep-muted)">Corgan</a></div>
+      <div class="fig" style="border-color:var(--on-deep)"><span class="n">G1</span><span class="muted"><span class="en">Community, noise and heat are screened at the first gate, because local opposition is now a planning risk in its own right.</span><span class="ko">소음, 열, 지역사회 영향은 G1 단계에서 검토합니다. 지역 주민 반대는 그 자체로 인허가 리스크가 되고 있습니다.</span></span></div>
     </div>
   </div>
 </section>
@@ -406,11 +464,11 @@ footer .logo{color:var(--on-deep)}
 <section class="band" id="projects">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">Projects</span><span class="ko">프로젝트</span></span><h2><span class="en">What we have done, <b>and in what role.</b></span><span class="ko">무엇을, <b>어떤 역할로 했는지.</b></span></h2></div>
-      <p class="muted"><span class="en">We list only work BDV has been appointed to, with the client's consent. Opportunities under review stay confidential.</span><span class="ko">BDV가 수임하고 발주처가 동의한 프로젝트만 게시합니다. 검토 중인 기회는 공개하지 않습니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">Projects</span><span class="ko">프로젝트</span></span><h2><span class="en">What we have done, <b>and in what role.</b></span><span class="ko">BDV 수임 <b>프로젝트</b></span></h2></div>
+      <p class="muted"><span class="en">We list only work BDV has been appointed to, with the client's consent. Opportunities under review stay confidential.</span><span class="ko">BDV가 수임하고 발주처가 공개에 동의한 프로젝트만 게시합니다. 검토 중인 사업은 공개하지 않습니다.</span></p>
     </div>
-    <div class="proj"><span class="tag bdv"><span class="en">BDV commission</span><span class="ko">BDV 수임</span></span><p class="muted"><span class="en">First BDV mandates will be listed here once appointed and cleared for publication by the client.</span><span class="ko">BDV가 수임하고 발주처가 공개를 승인한 프로젝트부터 게시합니다.</span></p><span></span></div>
-    <div class="empty"><span class="en">BDV is reviewing data centre opportunities in Korea. They are not listed until BDV is appointed and the client agrees to publication.</span><span class="ko">국내 데이터센터 사업 기회를 검토하고 있습니다. 수임과 발주처 동의 전에는 게시하지 않습니다.</span></div>
+    <div class="proj"><span class="tag bdv"><span class="en">BDV commission</span><span class="ko">BDV 수임</span></span><p class="muted"><span class="en">First BDV mandates will be listed here once appointed and cleared for publication by the client.</span><span class="ko">첫 수임 프로젝트는 발주처의 공개 승인 후 게시합니다.</span></p><span></span></div>
+    <div class="empty"><span class="en">BDV is reviewing data centre opportunities in Korea. They are not listed until BDV is appointed and the client agrees to publication.</span><span class="ko">현재 국내 데이터센터 사업 기회를 검토하고 있으며, 수임 및 발주처 동의 전에는 게시하지 않습니다.</span></div>
   </div>
 </section>
 
@@ -418,14 +476,14 @@ footer .logo{color:var(--on-deep)}
 <section class="band" id="about" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div class="stack"><span class="label"><span class="en">About BDV</span><span class="ko">회사소개</span></span><h2><span class="en">Independent. Architect-led. <b>Built for delivery.</b></span><span class="ko">독립적이고, 건축가가 이끌고, <b>실행에 강한 회사.</b></span></h2></div>
-      <p class="muted"><span class="en">BDV Global Partners is an independent development and delivery advisory firm working between the UK, Korea and international markets.</span><span class="ko">BDV Global Partners는 영국, 한국, 해외 시장을 잇는 독립 개발·실행 자문 회사입니다.</span></p>
+      <div class="stack"><span class="label"><span class="en">About BDV</span><span class="ko">회사 개요</span></span><h2><span class="en">Independent. Architect-led. <b>Built for delivery.</b></span><span class="ko">글로벌 개발관리 및 <b>기술자문 전문기업</b></span></h2></div>
+      <p class="muted"><span class="en">BDV Global Partners is an independent development and delivery advisory firm working between the UK, Korea and international markets.</span><span class="ko">BDV Global Partners는 영국과 한국을 중심으로 글로벌 사업을 추진하는 독립적인 개발관리 및 기술자문 전문기업입니다. 발주자 관점에서 사업 초기의 전력·부지·인허가, 공급망 리스크를 검토하고, 설계부터 조달 및 시운전까지 사업의 실행 가능성을 높입니다.</span></p>
     </div>
     <div class="about">
-      <div style="display:flex;flex-direction:column;gap:14px"><span class="label"><span class="en">Leadership</span><span class="ko">리더십</span></span>
-        <p><span class="en">More than ten years in the UK as a project manager and architect, with housing development, modular construction and data centre origination experience in Korea and abroad. Works in English and Korean with government and industry networks in Korea, Australia and Europe.</span><span class="ko">영국에서 10년 이상 프로젝트 PM 및 건축사로 활동하였고, 한국에서도 주택개발, 모듈러 건축, 국내외 데이터센터 사업 기획 경험을 갖추고, 영어·한국어로 한국, 호주, 유럽의 정부·산업 네트워크와 협업합니다.</span></p></div>
+      <div style="display:flex;flex-direction:column;gap:14px"><span class="label"><span class="en">Leadership</span><span class="ko">대표</span></span>
+        <p><span class="en">More than ten years in the UK as a project manager and architect, with housing development, modular construction and data centre origination experience in Korea and abroad. Works in English and Korean with government and industry networks in Korea, Australia and Europe.</span><span class="ko">영국에서 10년 이상 프로젝트 관리 및 건축설계 업무를 수행했으며, 한국에서 주택 개발, 모듈러 건축 및 국내외 데이터센터 사업기획 경험을 축적했습니다. 한국·호주·유럽의 정부·산업 네트워크와 영어·한국어로 협업합니다.</span></p></div>
       <div style="display:flex;flex-direction:column;gap:14px"><span class="label"><span class="en">How we work</span><span class="ko">일하는 원칙</span></span>
-        <ul class="ticks"><li><span class="en">Client-side and manufacturer-neutral</span><span class="ko">발주자 편, 제조사 중립</span></li><li><span class="en">Paid feasibility before big commitments</span><span class="ko">큰 결정 전에 유상 타당성 검토</span></li><li><span class="en">Stage gates with written approvals</span><span class="ko">서면 승인 기반 단계 관리</span></li><li><span class="en">Registered specialists for regulated roles</span><span class="ko">법정 업무는 등록 전문가와 수행</span></li><li><span class="en">Partners named only once agreements are signed</span><span class="ko">파트너명은 협약 체결 후 공개</span></li></ul></div>
+        <ul class="ticks"><li><span class="en">Client-side and manufacturer-neutral</span><span class="ko">발주자 측 개발관리, 제조사 중립</span></li><li><span class="en">Paid feasibility before big commitments</span><span class="ko">주요 투자 결정 전 유상 타당성 검토</span></li><li><span class="en">Stage gates with written approvals</span><span class="ko">단계별 서면 승인 원칙</span></li><li><span class="en">Registered specialists for regulated roles</span><span class="ko">법정 업무는 등록된 전문 회사가 수행</span></li><li><span class="en">Partners named only once agreements are signed</span><span class="ko">협력사 명칭은 협약 체결 후 공개</span></li></ul></div>
     </div>
   </div>
 </section>
@@ -435,28 +493,29 @@ footer .logo{color:var(--on-deep)}
   <div class="wrap contactgrid">
     <div style="display:flex;flex-direction:column;gap:22px">
       <span class="label"><span class="en">Contact</span><span class="ko">문의</span></span>
-      <h2><span class="en">Start with the site, <b>or the question.</b></span><span class="ko">부지든 질문이든, <b>거기서 시작합니다.</b></span></h2>
-      <p class="muted"><span class="en">An initial conversation is free and does not create an engagement. We sign an NDA before reviewing site data.</span><span class="ko">첫 상담은 무료이며 계약을 의미하지 않습니다. 부지 자료 검토 전에 비밀유지계약을 체결합니다.</span></p>
+      <h2><span class="en">Start with the site, <b>or the question.</b></span><span class="ko">부지 검토부터 <b>사업 상담까지</b></span></h2>
+      <p class="muted"><span class="en">An initial conversation is free and does not create an engagement. We sign an NDA before reviewing site data.</span><span class="ko">초기 상담은 무료이며, 상담만으로 업무 계약이 성립되지 않습니다. 부지 자료 검토 전 비밀유지계약을 체결합니다.</span></p>
       <div class="addr">
         <div><span class="mono">Email</span><a href="mailto:info@bdvgp.com">info@bdvgp.com</a></div>
         <div><span class="mono"><span class="en">Offices</span><span class="ko">거점</span></span>London · Seoul</div>
       </div>
     </div>
     <form id="enquiry" novalidate>
-      <div class="full" style="display:flex;flex-direction:column;gap:10px"><span style="font-size:.84rem;color:var(--on-deep-muted)"><span class="en">I am a</span><span class="ko">문의자 유형</span></span>
+      <div class="full" style="display:flex;flex-direction:column;gap:10px"><span style="font-size:.84rem;color:var(--on-deep-muted)"><span class="en">I am a</span><span class="ko">문의자 구분</span></span>
         <div class="who">
           <label><input type="radio" name="who" id="who-land" value="Landowner" checked><span class="en">Landowner</span><span class="ko">토지주</span></label>
           <label><input type="radio" name="who" id="who-am" value="Asset manager"><span class="en">Asset manager</span><span class="ko">자산운용사</span></label>
           <label><input type="radio" name="who" id="who-inv" value="Investor"><span class="en">Investor</span><span class="ko">투자자</span></label>
+          <label><input type="radio" name="who" id="who-op" value="Operator / developer"><span class="en">Operator / developer</span><span class="ko">운영사·시행사</span></label>
           <label><input type="radio" name="who" id="who-partner" value="Engineer / manufacturer"><span class="en">Engineer / manufacturer</span><span class="ko">엔지니어·제조사</span></label>
           <label><input type="radio" name="who" id="who-other" value="Other"><span class="en">Other</span><span class="ko">기타</span></label>
         </div></div>
-      <label for="f-name"><span class="en">Name</span><span class="ko">이름</span><input id="f-name" autocomplete="name"></label>
-      <label for="f-co"><span class="en">Company</span><span class="ko">회사</span><input id="f-co" autocomplete="organization"></label>
+      <label for="f-name"><span class="en">Name</span><span class="ko">성함</span><input id="f-name" autocomplete="name"></label>
+      <label for="f-co"><span class="en">Company</span><span class="ko">회사명</span><input id="f-co" autocomplete="organization"></label>
       <label for="f-email"><span class="en">Email</span><span class="ko">이메일</span><input id="f-email" type="email" autocomplete="email"></label>
-      <label for="f-loc"><span class="en">Site location or market</span><span class="ko">부지 위치 또는 시장</span><input id="f-loc"></label>
-      <label for="f-msg" class="full"><span class="en">What are you considering?</span><span class="ko">검토 중인 내용</span><textarea id="f-msg"></textarea></label>
-      <div class="full" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="cta fill" type="submit" style="cursor:pointer;font:inherit;font-weight:500"><span class="en">Send enquiry</span><span class="ko">문의 보내기</span> →</button><span class="sent" id="sent" hidden><span class="en">Your email app should open with the message ready. If not, write to info@bdvgp.com.</span><span class="ko">메일 프로그램이 열리면 보내기를 눌러주세요. 열리지 않으면 info@bdvgp.com으로 보내주세요.</span></span></div>
+      <label for="f-loc"><span class="en">Site location or market</span><span class="ko">부지 위치 또는 대상 지역</span><input id="f-loc"></label>
+      <label for="f-msg" class="full"><span class="en">What are you considering?</span><span class="ko">문의 내용</span><textarea id="f-msg"></textarea></label>
+      <div class="full" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="cta fill" type="submit" style="cursor:pointer;font:inherit;font-weight:500"><span class="en">Send enquiry</span><span class="ko">문의 보내기</span> →</button><span class="sent" id="sent" hidden><span class="en">Your email app should open with the message ready. If not, write to info@bdvgp.com.</span><span class="ko">메일 프로그램이 열리면 내용을 확인한 후 발송해 주십시오. 열리지 않을 경우 info@bdvgp.com으로 문의 바랍니다.</span></span></div>
     </form>
   </div>
 </section>
@@ -464,7 +523,7 @@ footer .logo{color:var(--on-deep)}
 
 <footer><div class="wrap">
   <a class="logo" href="#home"><b>BDV</b><span>Global Partners</span></a>
-  <span><span class="en">Precedent projects are shown for reference and are not BDV commissions.</span><span class="ko">참고 사례는 BDV 수임 실적이 아닙니다.</span></span>
+  <span><span class="en">Precedent projects are shown for reference and are not BDV commissions.</span><span class="ko">참고 사례는 BDV 수행 실적이 아닙니다.</span></span>
   <span>© 2026 BDV Global Partners · <a href="#home">↑ <span class="en">Top</span><span class="ko">맨 위로</span></a></span>
 </div></footer>
 
@@ -472,13 +531,13 @@ footer .logo{color:var(--on-deep)}
 (function(){
   var root=document.documentElement;
   var gates=[
-    ['G0',['Origination & NDA','발굴·비밀유지'],['Identify the landowner, developer or investor, sign an NDA and confirm BDV has authority to assess the opportunity.','토지주·개발사·투자자를 확인하고 비밀유지계약을 체결한 뒤, BDV가 검토 권한을 갖는지 확인합니다.'],['Opportunity register and preliminary mandate','사업기회 등록 및 예비 수임']],
-    ['G1',['Site & power screening','부지·전력 검토'],['Title, zoning, grid capacity, fibre, water, access, flood, environmental limits and neighbouring communities.','권리관계, 용도지역, 계통용량, 광케이블, 용수, 접근성, 침수, 환경 제약, 주변 지역사회.'],['Go / no-go site assessment','진행 여부 판단 보고서']],
-    ['G2',['Commercial feasibility','사업타당성'],['IT load against utility supply, operator requirements, indicative CAPEX, revenue, lease structure and exit options.','공급 전력 대비 IT 부하, 운영사 요구조건, 개략 사업비, 수익, 임대 구조, 출구 전략.'],['Investment feasibility and risk register','투자 타당성 및 리스크 관리대장']],
-    ['G3',['Concept & modular strategy','콘셉트·모듈러 전략'],['Appoint the architect and MEP engineers; bring manufacturers into a controlled design-assist process; choose stacked or infill.','건축가와 MEP 엔지니어를 선정하고, 제조사를 설계지원 절차에 참여시켜 적층·인필 방식을 결정합니다.'],['Concept design, modular options and cost plan','콘셉트 설계, 모듈러 대안, 비용계획']],
-    ['G4',['Planning, power & commitments','인허가·전력·계약'],['Statutory approvals, utility agreements, tenant discussions, financing and procurement strategy.','법정 인허가, 수전 계약, 임차인 협의, 금융 및 조달 전략.'],['Investment-ready development package','투자 실행 가능한 개발 패키지']],
-    ['G5',['Construction & commissioning','시공·시운전'],['Contractor procurement, programme, cost, factory production, site integration, testing and operational readiness.','시공사 조달, 일정, 비용, 공장 생산, 현장 통합, 시험, 운영 준비.'],['Commissioned and accepted asset','시운전 완료 및 인수된 자산']],
-    ['G6',['Sale, lease or handover','매각·임대·인계'],['Technical due diligence, warranties, documentation, commercial completion and final accounts.','기술실사, 하자보증, 준공 서류, 상업적 완료, 최종 정산.'],['Asset exit or operational transfer','자산 매각 또는 운영 이관']]
+    ['G0',['Origination & NDA','발굴·비밀유지'],['Identify the landowner, developer or investor, sign an NDA and confirm BDV has authority to assess the opportunity.','토지주·개발사·투자자를 확인하고 비밀유지계약을 체결한 후, BDV의 사업 검토 권한을 확인합니다.'],['Opportunity register and preliminary mandate','사업기회 등록 및 예비 업무협의']],
+    ['G1',['Site & power screening','부지·전력 검토'],['Title, zoning, grid capacity, fibre, water, access, flood, environmental limits and neighbouring communities.','권리관계, 용도지역, 계통용량, 광케이블, 용수, 접근성, 침수, 환경 제약 및 지역사회 영향을 검토합니다.'],['Go / no-go site assessment','진행 여부 판단 보고서']],
+    ['G2',['Commercial feasibility','사업타당성'],['IT load against utility supply, operator requirements, indicative CAPEX, revenue, lease structure and exit options.','공급 전력 대비 IT 부하, 운영사 요구조건, 개략 사업비, 수익, 임대 구조 및 출구 전략을 검토합니다.'],['Investment feasibility and risk register','투자 타당성 및 리스크 관리대장']],
+    ['G3',['Concept & modular strategy','콘셉트·모듈러 전략'],['Appoint the architect and MEP engineers; bring manufacturers into a controlled design-assist process; choose stacked or infill.','건축 및 MEP 설계사를 선정하고, 초기 설계 단계부터 제조사와 협업하여 적층·인필 공법을 결정합니다.'],['Concept design, modular options and cost plan','콘셉트 설계, 모듈러 대안, 비용계획']],
+    ['G4',['Planning, power & commitments','인허가·전력·계약'],['Statutory approvals, utility agreements, tenant discussions, financing and procurement strategy.','법정 인허가, 수전 계약, 임차인 협의, 금융 및 조달 전략을 수립합니다.'],['Investment-ready development package','투자 실행을 위한 개발 패키지']],
+    ['G5',['Construction & commissioning','시공·시운전'],['Contractor procurement, programme, cost, factory production, site integration, testing and operational readiness.','시공사 선정, 공정·비용 관리, 공장 제작, 현장 연결, 시험 및 운영 준비를 관리합니다.'],['Commissioned and accepted asset','시운전 완료 및 자산 인수']],
+    ['G6',['Sale, lease or handover','매각·임대·인계'],['Technical due diligence, warranties, documentation, commercial completion and final accounts.','기술실사, 하자보증, 준공 서류, 상업적 준공 및 최종 정산을 관리합니다.'],['Asset exit or operational transfer','자산 매각 또는 운영 이관']]
   ];
   var list=document.getElementById('steplist'), card=document.getElementById('stepcard'), cur=0;
   gates.forEach(function(g,i){
